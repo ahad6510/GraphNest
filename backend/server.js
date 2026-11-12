@@ -1,7 +1,4 @@
-/**
- * Author: Abdul Ahad Khan
- * Roll Number: 24BCD002
- */
+
 
 const express = require('express');
 const cors = require('cors');
